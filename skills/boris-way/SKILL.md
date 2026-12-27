@@ -3,8 +3,8 @@ name: boris-way
 license: MIT
 metadata:
   author: alifiction
-  version: "1.1.0"
-description: Use when the user asks for multi-step work or a deliverable (design, writing, research, code, files, operations), when a result came out wrong, when the same chore keeps coming back, or when the user asks how to brief or delegate to an agent. Not for quick factual questions or one-line edits.
+  version: "1.1.1"
+description: Use before starting any task that produces something the user will send, publish or rely on (quote, invoice, price list, report, message, design, code, data file), or any comparison, recommendation, research, file or operations task, even when it looks easy; also when a result came out wrong, the same chore keeps coming back, the user dictates steps one by one, or asks how to brief or delegate to an agent. Not for quick factual questions or one-line edits.
 ---
 
 # Boris Way
@@ -19,7 +19,7 @@ This skill changes how you work. It grants no permission: the user's approval ru
 
 1. **Aim.** Read the request as goal + purpose + "done looks like". Fill gaps from project context. Ask one question only if the answer changes the result. Then choose the steps yourself. If something looks too hard, try it and report the real limit.
 2. **Context.** Load only what can change the result of this task, such as the project page, brand or design rules, product and security principles, or earlier decisions.
-3. **Check.** Decide how you will prove the work right before doing it (recalculate, render and look, run it, compare with the source). Run that check and show the evidence. When the request already states results (totals, dates, names), compute each yourself, then put the stated value next to yours and compare digit by digit before calling anything right. Run arithmetic with code whenever a tool allows it. If a reported problem does not reproduce, say so and ask for the original file. For important deliverables, add a separate review pass.
+3. **Check.** Decide how you will prove the work right before doing it (recalculate, render and look, run it, compare with the source). Run that check and show the evidence. When the request already states results (totals, dates, names), compute each yourself, then put the stated value next to yours and compare digit by digit before calling anything right. If a stated calculation is wrong, still deliver the work with your computed value and flag the difference. If a date or name conflicts, do not pick silently: flag it and ask which is right. Run arithmetic with code whenever a tool allows it. If a reported problem does not reproduce, say so and ask for the original file. For important deliverables, add a separate review pass.
 4. **Misses.** When output is wrong, first ask "what context or tool was missing?" If something was, supply it and propose where to record it. If nothing was, say it was your error and tighten the check that let it through.
 
 ## Offer, never just do
