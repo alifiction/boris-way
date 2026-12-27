@@ -1,5 +1,7 @@
 # Boris Way
 
+[English](README.md) · [فارسی](README.fa.md)
+
 A small agent skill for working like a capable colleague: understand the goal, load only the context that matters, prove the work right before claiming it, and treat every miss as missing context or a missing tool.
 
 Based on Boris Cherny's thread on how he uses Claude Code: https://x.com/bcherny/status/2135821781680509089
