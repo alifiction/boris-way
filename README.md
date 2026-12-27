@@ -23,6 +23,18 @@ Or copy `skills/boris-way/SKILL.md` into your agent's skills folder, or paste it
 
 This skill grants no permission: your approval rules for committing, sending, publishing, deleting and spending stay exactly as they are.
 
+## Example
+
+Step-by-step brief (what this skill replaces):
+
+> First open the price list, then check the totals, then format it, then send me the file.
+
+Goal brief (what this skill teaches):
+
+> Get this price list ready for the client; the totals must be exact.
+
+The agent then chooses the steps, checks the totals itself, and reports with evidence: "Totals recalculated from the line items; two rows were off and are fixed. Checked against the source file; formatting not checked."
+
 ## License
 
 MIT
