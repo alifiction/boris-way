@@ -8,7 +8,11 @@ The thread is the basis. The coaching rule, the pocket card and the approval lim
 
 ## Install
 
-Copy `SKILL.md` into your agent's skills folder, or paste its contents into your agent's instructions.
+```bash
+npx skills add alifiction/boris-way
+```
+
+Or copy `skills/boris-way/SKILL.md` into your agent's skills folder, or paste its contents into your agent's instructions.
 
 ## The four habits
 
